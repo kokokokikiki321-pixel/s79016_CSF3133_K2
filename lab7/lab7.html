@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Side Navigation -->
+    <nav class="sidebar">
+        <h2>My Portfolio</h2>
+
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#about"><i class="fas fa-user"></i> About</a>
+        <a href="#gallery"><i class="fas fa-images"></i> Gallery</a>
+        <a href="#skills"><i class="fas fa-code"></i> Skills</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- 1. Transparent Image Text -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+                <h1>WELCOME TO MY PORTFOLIO</h1>
+
+                <p>
+                    Discover My Journey, Creativity and Skills.
+                    Turning Ideas Into Amazing Experiences.
+                </p>
+
+                <a href="#about" class="hero-btn">Explore More</a>
+            </div>
+
+        </section>
+
+
+        <!-- 2. Login Form on Image -->
+        <section id="contact" class="login-section">
+
+            <div class="login-box">
+
+                <h2>Welcome Back!</h2>
+
+                <p>Login to connect with me.</p>
+
+                <form id="loginForm">
+
+                    <input type="text"
+                    id="username"
+                    placeholder="Enter your name"
+                    required>
+
+                    <input type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required>
+
+                    <button type="submit">Login</button>
+
+                </form>
+
+                <p id="loginMessage"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. About Me -->
+        <section id="about" class="about-section">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! Welcome to my personal portfolio website.
+                I am passionate about technology, creativity and
+                web development. I enjoy learning new skills and
+                creating beautiful and interactive websites.
+            </p>
+
+        </section>
+
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="gallery-section">
+
+            <h2>My Gallery</h2>
+
+            <p>Explore some beautiful moments and inspirations.</p>
+
+            <div class="slideshow">
+
+                <img id="slideImage"
+                src="images/slide1.jpg"
+                alt="Portfolio slideshow">
+
+                <div class="slide-caption" id="slideCaption">
+                    Creative Inspiration
+                </div>
+
+                <button class="prev" onclick="changeSlide(-1)">
+                    &#10094;
+                </button>
+
+                <button class="next" onclick="changeSlide(1)">
+                    &#10095;
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- 5. Profile Card -->
+        <section class="profile-section">
+
+            <h2>My Profile</h2>
+
+            <div class="profile-card">
+
+                <img src="images/profile.jpg"
+                alt="Profile picture">
+
+                <h3>Your Name</h3>
+
+                <p class="job-title">Web Development Student</p>
+
+                <p>
+                    I am interested in web design, programming
+                    and creating modern digital experiences.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="https://facebook.com"
+                    target="_blank">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+
+                    <a href="https://instagram.com"
+                    target="_blank">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="https://linkedin.com"
+                    target="_blank">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 6. Progress Bar -->
+        <section id="skills" class="skills-section">
+
+            <h2>My Skills</h2>
+
+            <div class="skill">
+
+                <p>HTML</p>
+
+                <div class="progress-container">
+                    <div class="progress html">90%</div>
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <p>CSS</p>
+
+                <div class="progress-container">
+                    <div class="progress css">80%</div>
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <p>JavaScript</p>
+
+                <div class="progress-container">
+                    <div class="progress javascript">65%</div>
+                </div>
+
+            </div>
+
+            <div class="skill">
+
+                <p>Web Design</p>
+
+                <div class="progress-container">
+                    <div class="progress design">75%</div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 7. Collapsible Section -->
+        <section class="faq-section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    What is this website about?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        This website is my personal portfolio
+                        where visitors can learn about me,
+                        my interests and my skills.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    What are my skills?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        My skills include HTML, CSS,
+                        JavaScript and web design.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <div class="faq-item">
+
+                <button class="faq-question">
+                    How can you contact me?
+                    <span>+</span>
+                </button>
+
+                <div class="faq-answer">
+                    <p>
+                        You can contact me through my social
+                        media links or the contact form.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer>
+
+            <p>
+                &copy; 2026 My Personal Portfolio.
+                All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,471 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+}
+
+/* Side Navigation */
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    background-color: #172554;
+    padding-top: 30px;
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.sidebar h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 16px 25px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #3b82f6;
+    padding-left: 35px;
+}
+
+/* Main Content */
+main {
+    margin-left: 220px;
+}
+
+/* 1. Transparent Image Text */
+.hero {
+    height: 550px;
+    background:
+        linear-gradient(rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)),
+        url("images/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #3b82f6;
+    color: white;
+    padding: 13px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #1d4ed8;
+    transform: scale(1.05);
+}
+
+/* 2. Login Form on Image */
+.login-section {
+    background:
+        linear-gradient(rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)),
+        url("images/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    padding: 70px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.login-box {
+    background: rgba(255,255,255,0.92);
+    padding: 35px;
+    width: 350px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+.login-box h2 {
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-box button:hover {
+    background-color: #172554;
+}
+
+#loginMessage {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
+
+/* Section Styling */
+section:not(.hero):not(.login-section) {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+section h2 {
+    color: #172554;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+/* About Section */
+.about-section {
+    background-color: white;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* 4. Automatic Slideshow */
+.gallery-section {
+    background-color: #e0e7ff;
+}
+
+.slideshow {
+    position: relative;
+    max-width: 750px;
+    height: 380px;
+    margin: 30px auto;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.slideshow img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.slide-caption {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 18px;
+    font-size: 20px;
+}
+
+.prev, .next {
+    position: absolute;
+    top: 45%;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.prev:hover, .next:hover {
+    background: #2563eb;
+}
+
+/* 5. Profile Card */
+.profile-section {
+    background-color: white;
+}
+
+.profile-card {
+    background-color: #f8fafc;
+    width: 320px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+}
+
+.profile-card img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #2563eb;
+    margin-bottom: 15px;
+}
+
+.profile-card h3 {
+    color: #172554;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.job-title {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.profile-card p {
+    line-height: 1.6;
+}
+
+.social-icons {
+    margin-top: 20px;
+}
+
+.social-icons a {
+    color: #2563eb;
+    font-size: 25px;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #172554;
+}
+
+/* 6. Progress Bar */
+.skills-section {
+    background-color: #e0e7ff;
+}
+
+.skill {
+    max-width: 650px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.skill p {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.progress-container {
+    width: 100%;
+    height: 25px;
+    background-color: #cbd5e1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    color: white;
+    text-align: right;
+    padding-right: 10px;
+    line-height: 25px;
+    border-radius: 20px;
+    animation: loadProgress 2s ease;
+}
+
+.html {
+    width: 90%;
+    background-color: #2563eb;
+}
+
+.css {
+    width: 80%;
+    background-color: #16a34a;
+}
+
+.javascript {
+    width: 65%;
+    background-color: #eab308;
+}
+
+.design {
+    width: 75%;
+    background-color: #9333ea;
+}
+
+@keyframes loadProgress {
+    from {
+        width: 0;
+    }
+}
+
+/* 7. Collapsible Section */
+.faq-section {
+    background-color: white;
+}
+
+.faq-item {
+    max-width: 750px;
+    margin: 15px auto;
+    text-align: left;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 18px;
+    background-color: #172554;
+    color: white;
+    border: none;
+    text-align: left;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 7px;
+}
+
+.faq-question:hover {
+    background-color: #2563eb;
+}
+
+.faq-question span {
+    float: right;
+    font-size: 20px;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    background-color: #f1f5f9;
+    transition: max-height 0.4s ease;
+    border-radius: 0 0 7px 7px;
+}
+
+.faq-answer p {
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding: 10px;
+    }
+
+    .sidebar h2 {
+        margin: 10px;
+    }
+
+    .sidebar a {
+        display: inline-block;
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    main {
+        margin-left: 0;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .slideshow {
+        height: 250px;
+    }
+
+    .profile-card {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    section:not(.hero):not(.login-section) {
+        padding: 40px 20px;
+    }
+}
+
+@media screen and (max-width: 450px) {
+
+    .sidebar a {
+        padding: 8px 5px;
+        font-size: 11px;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+
+    .login-box {
+        width: 100%;
+    }
+}
