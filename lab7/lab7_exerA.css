@@ -1,0 +1,165 @@
+
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    scroll-behavior: smooth;
+    background-color: #f5f5f5;
+}
+
+/* Fixed left navigation */
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #245c3a;
+    padding-top: 20px;
+    z-index: 1000;
+}
+
+.sidebar h3 {
+    color: white;
+    text-align: center;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Navigation hover effect */
+.sidebar a:hover {
+    background-color: #4caf50;
+}
+
+/* Main content */
+main {
+    margin-left: 200px;
+    padding: 15px;
+}
+
+/* Banner styling */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Banner title overlay */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    padding: 10px 20px;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    width: 80%;
+}
+
+/* Section styling */
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #245c3a;
+}
+
+/* Slideshow styling */
+.slide {
+    display: none;
+}
+
+.slide img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Progress bar background */
+.progress-container {
+    background: #e0e0e0;
+    height: 20px;
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Progress bar */
+.progress-bar {
+    background: #4caf50;
+    height: 100%;
+    width: 0%;
+    color: white;
+    text-align: center;
+    line-height: 20px;
+    transition: width 0.3s;
+}
+
+/* Button styling */
+button {
+    padding: 10px 20px;
+    margin: 10px 5px 10px 0;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #245c3a;
+}
+
+button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+
+/* FAQ styling */
+.collapsible {
+    width: 100%;
+    text-align: left;
+    background-color: #4caf50;
+    margin-bottom: 5px;
+}
+
+/* FAQ answers */
+.content {
+    display: none;
+    padding: 10px;
+    background: #f1f1f1;
+    margin-bottom: 10px;
+}
+
+/* Responsive layout */
+@media screen and (max-width: 600px) {
+    .sidebar {
+        width: 120px;
+    }
+
+    main {
+        margin-left: 130px;
+    }
+
+    .banner-text {
+        font-size: 20px;
+    }
+}

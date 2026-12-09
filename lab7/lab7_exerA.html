@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+
+    <!-- Link external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+
+<body>
+
+    <!-- Errors corrected:
+         Error 1 (Line 8): Banner position changed to relative in CSS.
+         Error 2 (Line 10): Banner title positioning fixed using parent positioning.
+         Error 3 (Line 13): Slideshow JavaScript corrected.
+         Error 4 (Line 41): slides[1] changed to slides[i].
+         Error 5 (Line 44): Changed > to >=.
+         Error 6 (Line 46): setTimeout(showSlides(), 3000)
+                            changed to setTimeout(showSlides, 3000).
+         Error 7 (Line 51): Changed "Join" to "join".
+         Error 8: Progress bar now displays percentage text.
+         Error 9: Added Reset button and full registration message.
+         Error 10: FAQ buttons now work independently.
+         Error 11: Added navigation and three page sections.
+    -->
+
+    <!-- Fixed side navigation -->
+    <nav class="sidebar">
+        <h3>EcoKampus</h3>
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main page content -->
+    <main>
+
+        <!-- Banner section -->
+        <section id="home" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic slideshow -->
+        <section id="activities">
+            <h2>Volunteer Activities</h2>
+
+            <div class="slide">
+                <img src="photo1.jpg" alt="Beach clean-up">
+            </div>
+
+            <div class="slide">
+                <img src="photo2.jpg" alt="Tree planting">
+            </div>
+
+            <div class="slide">
+                <img src="photo3.jpg" alt="Recycling booth">
+            </div>
+        </section>
+
+        <!-- Registration progress -->
+        <section id="registration">
+            <h2>Volunteer Registration Progress</h2>
+
+            <div class="progress-container">
+                <div id="bar" class="progress-bar">0%</div>
+            </div>
+
+            <p id="message"></p>
+
+            <button id="join">Join as Volunteer</button>
+            <button id="reset">Reset</button>
+        </section>
+
+        <!-- FAQ section -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">Who can join?</button>
+            <div class="content">
+                <p>All UM students and staff are welcome.</p>
+            </div>
+
+            <button class="collapsible">What should I bring?</button>
+            <div class="content">
+                <p>Please bring a water bottle, gloves and comfortable clothing.</p>
+            </div>
+
+            <button class="collapsible">Is registration free?</button>
+            <div class="content">
+                <p>Yes, registration is completely free.</p>
+            </div>
+
+            <button class="collapsible">When is the event?</button>
+            <div class="content">
+                <p>Please check the official EcoKampus event announcement for the event date.</p>
+            </div>
+
+            <button class="collapsible">Do I receive a certificate?</button>
+            <div class="content">
+                <p>Yes, volunteers will receive a participation certificate.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+</html>
