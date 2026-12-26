@@ -1,0 +1,73 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 20px;
+}
+
+/* Header */
+header {
+    background-color: #205575;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Content sections */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+/* Buttons and hover effect */
+button {
+    padding: 10px 20px;
+    background-color: #2878a8;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin: 5px;
+}
+button:hover {
+    background-color: #16435e;
+}
+
+/* Game images */
+img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* Player and computer choices */
+.choices {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    text-align: center;
+}
+
+/* History table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #205575;
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
