@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>General Knowledge Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="quiz-container">
+    <header class="quiz-header">
+      <p class="eyebrow">KNOWLEDGE CHALLENGE</p>
+      <h1>Quick Quiz</h1>
+      <p>Test your knowledge one question at a time.</p>
+    </header>
+
+    <section id="quiz-section" class="quiz-card">
+      <div class="quiz-top">
+        <span id="question-count">Question 1 of 10</span>
+        <div class="timer">Time left: <strong id="timer">15</strong>s</div>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+
+      <h2 id="question">Question will appear here</h2>
+      <div id="answer-options" class="answer-options"></div>
+
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <button id="next-button" class="next-button" disabled>Next Question</button>
+    </section>
+
+    <section id="result-section" class="result-card" hidden>
+      <p class="eyebrow">QUIZ COMPLETED</p>
+      <h2>Your Result</h2>
+      <p id="score-text" class="score-text"></p>
+      <p id="result-message"></p>
+      <button id="restart-button" class="next-button">Try Again</button>
+    </section>
+
+    <footer>
+      <p>Good luck! Choose the best answer before the timer ends.</p>
+    </footer>
+  </main>
+</body>
+</html>
