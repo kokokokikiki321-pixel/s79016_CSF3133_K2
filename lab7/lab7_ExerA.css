@@ -1,0 +1,98 @@
+/* General page styling */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 20px; }
+body { margin: 0; font-family: Arial, sans-serif; color: #20312b; background: #f5f8f5; }
+
+/* Fixed vertical side navigation */
+.side-nav {
+  position: fixed; top: 0; left: 0; z-index: 10;
+  width: 190px; height: 100vh; padding: 35px 16px;
+  display: flex; flex-direction: column; gap: 12px; background: #173f35;
+}
+.side-nav a {
+  color: white; text-decoration: none; padding: 13px 14px;
+  border-radius: 8px; transition: 0.2s;
+}
+.side-nav a:hover { background: #2c6a55; padding-left: 20px; }
+.page-content { margin-left: 190px; min-width: 0; }
+
+/* Banner overlay is positioned relative to its image container */
+.banner { position: relative; height: 390px; overflow: hidden; background: #315d4c; }
+.banner > img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.banner::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(90deg, rgba(0,0,0,.48), rgba(0,0,0,.08));
+}
+.banner-text {
+  position: absolute; z-index: 1; top: 50%; left: 50%;
+  transform: translate(-50%,-50%); width: min(90%,760px);
+  padding: 22px 28px; color: white; text-align: center;
+  background: rgba(0,0,0,.48); border: 1px solid rgba(255,255,255,.25);
+  border-radius: 14px;
+}
+.banner-text h1 { margin: 8px 0; font-size: clamp(30px,5vw,52px); }
+.banner-text p:last-child { margin-bottom: 0; }
+.eyebrow { color: #398064; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+
+/* Shared section layout */
+.section { max-width: 1050px; margin: 0 auto; padding: 65px 7%; }
+.section-heading { text-align: center; margin-bottom: 28px; }
+.section-heading h2 { margin: 8px 0; font-size: 30px; }
+.section-heading p:last-child { color: #64746d; line-height: 1.6; }
+
+/* Slideshow */
+.slideshow {
+  position: relative; max-width: 820px; height: 390px; margin: auto;
+  overflow: hidden; border-radius: 15px; background: #dce8df;
+  box-shadow: 0 10px 28px rgba(20,55,40,.12);
+}
+.slide { display: none; position: relative; width: 100%; height: 100%; }
+.slide img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.slide-caption {
+  position: absolute; right: 0; bottom: 0; left: 0; padding: 18px;
+  color: white; font-size: 20px; font-weight: bold;
+  background: linear-gradient(transparent, rgba(0,0,0,.75));
+}
+
+/* Registration progress bar */
+.registration-section { max-width: none; background: #eaf2eb; }
+.registration-section > * { max-width: 820px; margin-left: auto; margin-right: auto; }
+.progress-container { height: 25px; overflow: hidden; border-radius: 20px; background: #d1ddd3; }
+.progress-bar { width: 0; height: 100%; border-radius: 20px; background: #3b986c; transition: width .35s; }
+.progress-text { text-align: center; color: #285b43; font-weight: bold; }
+.full-message { min-height: 24px; text-align: center; color: #187344; font-weight: bold; }
+.button-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+button { font: inherit; }
+.primary-button, .secondary-button {
+  border: 0; border-radius: 8px; padding: 13px 20px; cursor: pointer; font-weight: bold;
+}
+.primary-button { color: white; background: #26734f; }
+.primary-button:hover:not(:disabled) { background: #18583b; }
+.primary-button:disabled { cursor: not-allowed; opacity: .55; }
+.secondary-button { color: #244c3a; background: #d3e1d6; }
+.secondary-button:hover { background: #c0d5c6; }
+
+/* Independent FAQ accordion panels */
+.faq-section { max-width: 900px; }
+.faq-item { margin: 12px 0; border: 1px solid #d9e3dc; border-radius: 9px; overflow: hidden; background: white; }
+.collapsible {
+  display: flex; justify-content: space-between; width: 100%; padding: 17px 19px;
+  border: 0; color: #203d30; background: white; text-align: left; font-weight: bold; cursor: pointer;
+}
+.collapsible:hover, .collapsible[aria-expanded="true"] { background: #edf5ef; }
+.content { display: none; padding: 0 19px 16px; color: #596b61; line-height: 1.6; }
+.content.open { display: block; }
+.site-footer { padding: 22px; color: #dce9df; background: #173f35; text-align: center; }
+
+/* Responsive navigation and content */
+@media (max-width: 700px) {
+  .side-nav {
+    position: sticky; top: 0; width: 100%; height: auto; padding: 8px;
+    flex-direction: row; justify-content: center; flex-wrap: wrap;
+  }
+  .side-nav a { padding: 9px 10px; font-size: 13px; }
+  .page-content { margin-left: 0; }
+  .banner { height: 310px; }
+  .slideshow { height: 260px; }
+  .section { padding: 45px 6%; }
+}

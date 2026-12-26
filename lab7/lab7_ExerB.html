@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KampusFit Club Membership</title>
+  <link rel="stylesheet" href="lab7_ExerB.css">
+  <script src="lab7_ExerB.js" defer></script>
+</head>
+<body>
+  <!-- Fixed side navigation links to About, Coach and Join. -->
+  <nav class="side-nav" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#coach">Coach</a><a href="#join">Join</a>
+  </nav>
+
+  <main class="page-content">
+    <!-- Full-width banner with semi-transparent centred overlay. -->
+    <header class="hero" id="about">
+      <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=1600&amp;q=80" alt="Modern fitness gym">
+      <div class="hero-overlay">
+        <p class="eyebrow">MOVE • TRAIN • GROW</p>
+        <h1>KampusFit Club</h1>
+        <p>Build a stronger, healthier campus community.</p>
+      </div>
+    </header>
+
+    <!-- About section -->
+    <section class="section about-section">
+      <p class="eyebrow">ABOUT US</p>
+      <h2>Fitness for Every Student</h2>
+      <p>KampusFit Club is a student fitness community that encourages healthy habits through fun activities, group workouts and supportive coaching. Beginners and experienced athletes are welcome.</p>
+    </section>
+
+    <!-- Coach profile card with round image, social links and contact button. -->
+    <section class="section coach-section" id="coach">
+      <p class="eyebrow">MEET YOUR COACH</p><h2>Our Fitness Coach</h2>
+      <article class="profile-card">
+        <img class="coach-image" src="https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="Fitness coach portrait">
+        <h3>Alex Morgan</h3>
+        <p class="coach-title">Certified Fitness Coach</p>
+        <p class="coach-description">Alex helps students build confidence, improve fitness and reach realistic health goals through safe and enjoyable training.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </div>
+        <a class="contact-button" href="mailto:kampusfit@example.com">Contact</a>
+      </article>
+    </section>
+
+    <!-- Registration form placed over a background image. -->
+    <section class="section join-section" id="join">
+      <div class="join-background">
+        <div class="form-card">
+          <p class="eyebrow">BECOME A MEMBER</p>
+          <h2>Join KampusFit</h2>
+          <p>Complete all four fields to reach 100% form progress.</p>
+
+          <!-- Four required fields contribute 25% each to the progress bar. -->
+          <div class="progress-area">
+            <div class="progress-track" id="progress-track" role="progressbar"
+                 aria-label="Form completion progress" aria-valuemin="0"
+                 aria-valuemax="100" aria-valuenow="0">
+              <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p id="progress-text" class="progress-text">0% completed</p>
+            <p id="progress-message" class="progress-message" aria-live="polite"></p>
+          </div>
+
+          <form id="membership-form">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="example@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="012-3456789" required>
+            </div>
+            <div class="form-group">
+              <label for="activity">Preferred Activity</label>
+              <select id="activity" name="activity" required>
+                <option value="">Select an activity</option>
+                <option value="Gym Training">Gym Training</option>
+                <option value="Yoga">Yoga</option>
+                <option value="Running">Running</option>
+                <option value="Group Fitness">Group Fitness</option>
+              </select>
+            </div>
+            <button type="submit" class="submit-button">Submit Registration</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer"><p>&copy; 2026 KampusFit Club | Student Fitness Community</p></footer>
+  </main>
+</body>
+</html>
